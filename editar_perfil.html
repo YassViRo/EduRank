@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editar Perfil - EduRank</title>
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/css/main.css" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- NAVBAR COMPLETA -->
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+  
+      <!-- Logo -->
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <h1 class="sitename">EduRank</h1>
+      </a>
+  
+      <!-- Menú -->
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+  
+          <!-- Dropdown: Exámenes -->
+          <li class="dropdown">
+            <a href="#"><span>Exámenes</span> <i class="bi bi-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="examenes.html">Ver exámenes de admisión</a></li>
+              <li><a href="precios.html">Precios</a></li>
+              <li><a href="mis_examenes.html">Mis Exámenes</a></li>
+            </ul>
+          </li>
+  
+          <!-- Ítems fuera del dropdown -->
+          <li><a href="nosotros.html">Sobre nosotros</a></li>
+          <li><a href="contactanos.html">Contáctanos</a></li>
+          <li><a href="mi_perfil.html">Mi Perfil</a></li>
+        </ul>
+  
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+  
+      <!-- Botón verde -->
+      <a class="btn-getstarted" href="examenes.html">Empieza tu preparación</a>
+  
+    </div>
+  </header>
+  
+
+  <!-- FORMULARIO MEJORADO -->
+  <main class="container my-5 pt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+
+        <div class="card shadow-sm">
+          <div class="card-header text-center bg-white">
+            <h3 class="mb-0"><i class="bi bi-person-gear"></i> Editar Perfil</h3>
+            <p class="text-muted mb-0">Modifica tu información personal y de acceso</p>
+          </div>
+
+          <div class="card-body">
+            <form action="#" method="post">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombre" placeholder="Bryan Yovera" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="correo" class="form-label">Correo electrónico</label>
+                  <input type="email" class="form-control" id="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="contrasena" class="form-label">Nueva contraseña</label>
+                  <input type="password" class="form-control" id="contrasena" placeholder="********">
+                  <small class="text-muted">Déjalo en blanco si no deseas cambiarla</small>
+                </div>
+
+                <div class="col-md-6">
+                  <label for="confirmar" class="form-label">Confirmar contraseña</label>
+                  <input type="password" class="form-control" id="confirmar" placeholder="********">
+                </div>
+              </div>
+
+              <div class="d-grid mt-4">
+                <button type="submit" class="btn" style="background-color: #57cc83; color: white;">Guardar cambios</button>
+            </div>
+
+              <div class="text-center mt-3">
+                <a href="mi_perfil.html" class="text-decoration-none"><i class="bi bi-arrow-left"></i> Cancelar y volver</a>
+              </div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-4 bg-light mt-5">
+    <p class="mb-0">© 2025 EduRank - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>

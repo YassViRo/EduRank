@@ -28,35 +28,43 @@
   <link href="assets/css/main.css" rel="stylesheet">
 </head>
 
-<body class="contact-page">
+<header id="header" class="header d-flex align-items-center sticky-top">
+  <div class="container-fluid container-xl position-relative d-flex align-items-center">
 
-  <header id="header" class="header d-flex align-items-center sticky-top">
-    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+    <!-- Logo -->
+    <a href="index.html" class="logo d-flex align-items-center me-auto">
+      <h1 class="sitename">EduRank</h1>
+    </a>
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto">
-        <h1 class="sitename">EduRank</h1>
-      </a>
+    <!-- Menú -->
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="index.html">Inicio</a></li>
-          <li class="dropdown">
-            <a href="#" class="has-dropdown">Exámenes <i class="bi bi-chevron-down"></i></a>
-            <ul class="dropdown-menu">
-              <li><a href="examenes.html">Ver exámenes de admisión</a></li>
-              <li><a href="precios.html">Precios</a></li>
-            </ul>
-          </li>
-          <li><a href="nosotros.html">Sobre nosotros</a></li>
-          <li><a href="contactanos.html" class="active">Contáctanos</a></li>
-        </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
-      </nav>
+        <!-- Dropdown: Exámenes -->
+        <li class="dropdown">
+          <a href="#"><span>Exámenes</span> <i class="bi bi-chevron-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="examenes.html">Ver exámenes de admisión</a></li>
+            <li><a href="precios.html">Precios</a></li>
+            <li><a href="mis_examenes.html">Mis Exámenes</a></li>
+          </ul>
+        </li>
 
-      <a class="btn-getstarted" href="login.html">Empieza tu preparación</a>
+        <!-- Ítems fuera del dropdown -->
+        <li><a href="nosotros.html">Sobre nosotros</a></li>
+        <li><a href="contactanos.html">Contáctanos</a></li>
+        <li><a href="mi_perfil.html">Mi Perfil</a></li>
+      </ul>
 
-    </div>
-  </header>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+    <!-- Botón verde -->
+    <a class="btn-getstarted" href="examenes.html">Empieza tu preparación</a>
+
+  </div>
+</header>
 
   <main class="main">
 
