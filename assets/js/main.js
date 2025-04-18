@@ -32,7 +32,7 @@
     mobileNavToggleBtn.classList.toggle('bi-list');
     mobileNavToggleBtn.classList.toggle('bi-x');
   }
-  mobileNavToggleBtn.addEventListener('click', mobileNavToogle);
+  mobileNavToggleBtn?.addEventListener('click', mobileNavToogle);
 
   /**
    * Hide mobile nav on same-page/hash links
@@ -43,7 +43,6 @@
         mobileNavToogle();
       }
     });
-
   });
 
   /**
@@ -78,7 +77,7 @@
       window.scrollY > 100 ? scrollTop.classList.add('active') : scrollTop.classList.remove('active');
     }
   }
-  scrollTop.addEventListener('click', (e) => {
+  scrollTop?.addEventListener('click', (e) => {
     e.preventDefault();
     window.scrollTo({
       top: 0,
@@ -132,5 +131,63 @@
   }
 
   window.addEventListener("load", initSwiper);
+
+  /**
+   * Password Recovery Functions
+   */
+  function initPasswordRecovery() {
+    const resetForm = document.getElementById('resetForm');
+    const verificationCodeInput = document.getElementById('verificationCode');
+
+    // Send verification code function
+    window.sendVerificationCode = function() {
+      const email = document.getElementById('email').value;
+      if (!email) {
+        alert('Por favor ingresa tu correo electrónico');
+        return;
+      }
+
+      // Here you would make an API call to send the verification code
+      // For now, we'll just simulate the process
+      document.getElementById('step1').style.display = 'none';
+      document.getElementById('step2').style.display = 'block';
+    };
+
+    // Verification code input handler
+    verificationCodeInput?.addEventListener('input', function() {
+      const code = this.value;
+      const newPassword = document.getElementById('newPassword');
+      const confirmPassword = document.getElementById('confirmPassword');
+
+      // Enable password fields if code is 6 digits
+      if (code.length === 6) {
+        newPassword.disabled = false;
+        confirmPassword.disabled = false;
+      } else {
+        newPassword.disabled = true;
+        confirmPassword.disabled = true;
+      }
+    });
+
+    // Form submit handler
+    resetForm?.addEventListener('submit', function(e) {
+      e.preventDefault();
+      const newPassword = document.getElementById('newPassword').value;
+      const confirmPassword = document.getElementById('confirmPassword').value;
+
+      if (newPassword !== confirmPassword) {
+        alert('Las contraseñas no coinciden');
+        return;
+      }
+
+      // Here you would make an API call to update the password
+      // For now, we'll just simulate success
+      alert('Contraseña actualizada exitosamente');
+      window.location.href = 'login.html';
+    });
+  }
+
+  // Initialize password recovery functionality
+  window.addEventListener('load', initPasswordRecovery);
 
 })();

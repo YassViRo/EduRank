@@ -40,9 +40,13 @@
       <nav id="navmenu" class="navmenu">
         <ul>
           <li><a href="index.html">Inicio</a></li>
-          <li><a href="examenes.html">Exámenes</a></li>
-          <li><a href="eventos.html">Eventos</a></li>
-          <li><a href="precios.html" class="active">Precios</a></li>
+          <li class="dropdown">
+            <a href="#" class="has-dropdown">Exámenes <i class="bi bi-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="examenes.html">Ver exámenes de admisión</a></li>
+              <li><a href="precios.html" class="active">Precios</a></li>
+            </ul>
+          </li>
           <li><a href="nosotros.html">Sobre nosotros</a></li>
           <li><a href="contactanos.html">Contáctanos</a></li>
         </ul>
@@ -80,13 +84,10 @@
 
     <!-- Pricing Section -->
     <section id="pricing" class="pricing section">
-
       <div class="container">
-
-        <div class="row gy-3">
-
-          <div class="col-xl-3 col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="pricing-item">
+        <div class="row justify-content-center align-items-center gy-3">
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="pricing-item featured text-center">
               <h3>Gratuito</h3>
               <h4><sup>S/</sup>0<span> / mes</span></h4>
               <ul>
@@ -102,8 +103,8 @@
             </div>
           </div>
 
-          <div class="col-xl-3 col-lg-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="pricing-item featured">
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="pricing-item text-center">
               <h3>Premium</h3>
               <h4><sup>S/</sup>70<span> / mes</span></h4>
               <ul>
@@ -119,8 +120,8 @@
             </div>
           </div>
 
-          <div class="col-xl-3 col-lg-6" data-aos="fade-up" data-aos-delay="300">
-            <div class="pricing-item">
+          <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="pricing-item text-center">
               <h3>Corporativo</h3>
               <h4><sup>S/</sup>600<span> / mes</span></h4>
               <ul>
@@ -135,17 +136,13 @@
               </div>
             </div>
           </div>
-
         </div>
-
       </div>
-
     </section>
 
   </main>
 
   <footer id="footer" class="footer position-relative light-background">
-
     <div class="container footer-top">
       <div class="row gy-4">
         <div class="col-lg-4 col-md-6 footer-about">
@@ -198,14 +195,12 @@
             <div class="sent-message">¡Tu solicitud de suscripción ha sido enviada!</div>
           </form>
         </div>
-
       </div>
     </div>
 
     <div class="container copyright text-center mt-4">
       <p>© <span>Copyright</span> <strong class="px-1 sitename">EduRank</strong> <span>Todos los derechos reservados</span></p>
     </div>
-
   </footer>
 
   <!-- Scroll Top -->
@@ -226,5 +221,4 @@
   <script src="assets/js/main.js"></script>
 
 </body>
-
 </html>
