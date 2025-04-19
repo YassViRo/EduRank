@@ -1,33 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Mi Perfil - EduRank</title>
+  <meta name="description" content="Gestiona tu perfil y revisa tu progreso en EduRank">
 
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
-  <link href="assets/css/main.css" rel="stylesheet" />
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
 </head>
 
 <body>
-
-  <!-- NAVBAR COMPLETA -->
   <header id="header" class="header d-flex align-items-center sticky-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center">
-  
-      <!-- Logo -->
       <a href="index.html" class="logo d-flex align-items-center me-auto">
         <h1 class="sitename">EduRank</h1>
       </a>
-  
-      <!-- Menú -->
+      
       <nav id="navmenu" class="navmenu">
         <ul>
           <li><a href="index.html">Inicio</a></li>
-  
-          <!-- Dropdown: Exámenes -->
           <li class="dropdown">
             <a href="#"><span>Exámenes</span> <i class="bi bi-chevron-down"></i></a>
             <ul class="dropdown-menu">
@@ -36,118 +43,157 @@
               <li><a href="mis_examenes.html">Mis Exámenes</a></li>
             </ul>
           </li>
-  
-          <!-- Ítems fuera del dropdown -->
           <li><a href="nosotros.html">Sobre nosotros</a></li>
           <li><a href="contactanos.html">Contáctanos</a></li>
-          <li><a href="mi_perfil.html">Mi Perfil</a></li>
+          
+          <!-- Mi Perfil Dropdown -->
+          <li class="dropdown">
+            <a href="mi_perfil.html"><span>Mi Perfil</span> <i class="bi bi-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="editar_perfil.html"><i class="bi bi-person me-2"></i>Editar perfil</a></li>
+              <li><a href="#" class="logout-link"><i class="bi bi-box-arrow-right me-2"></i>Cerrar sesión</a></li>
+            </ul>
+          </li>
         </ul>
-  
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-  
-      <!-- Botón verde -->
-      <a class="btn-getstarted" href="examenes.html">Empieza tu preparación</a>
-  
     </div>
   </header>
 
-  <!-- CONTENIDO PRINCIPAL -->
-  <main class="container mt-5 pt-5">
-    <div class="row mb-4 justify-content-center">
-
-      <!-- FOTO Y DATOS -->
-      <div class="col-md-3 text-center">
-        <img id="preview" src="assets/img/perfil.jpg" alt="Foto de perfil"
-        style="width: 300px; height: 300px; object-fit: cover; border-radius: 0.5rem;" class="img-thumbnail mb-3">
-      
-        <h4 class="fw-bold">Bryan Yovera</h4>
-        <p class="text-muted">Estudiante Premium</p>
-
-        <div class="d-grid gap-2">
-          <a href="editar_perfil.html" class="btn btn-outline-primary btn-sm"><i class="bi bi-pencil-square"></i> Editar Perfil</a>
-
-          <!-- Cambiar foto -->
-          <label for="fotoPerfil" class="btn btn-outline-secondary btn-sm"><i class="bi bi-upload"></i> Cambiar Foto</label>
-          <input class="form-control d-none" type="file" id="fotoPerfil" accept="image/*">
-        </div>
-      </div>
-
-      <!-- PROGRESO -->
-      <div class="col-md-9">
-        <h4 class="mb-3"><i class="bi bi-bar-chart-line"></i> Tu Progreso</h4>
-        <div class="row mb-3">
-          <div class="col-md-4">
-            <div class="card text-center">
-              <div class="card-body">
-                <h6 class="text-muted">Exámenes completados</h6>
-                <p class="display-6 fw-bold">12</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card text-center">
-              <div class="card-body">
-                <h6 class="text-muted">Puntaje promedio</h6>
-                <p class="display-6 fw-bold">82%</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <div class="card text-center">
-              <div class="card-body">
-                <h6 class="text-muted">Ranking actual</h6>
-                <p class="display-6 fw-bold">#1</p>
-              </div>
+  <main class="main">
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1>Mi Perfil</h1>
+              <p class="mb-0">Gestiona tu información personal y revisa tu progreso académico</p>
             </div>
           </div>
         </div>
-
-        <!-- HISTORIAL -->
-        <h4 class="mt-5 mb-3"><i class="bi bi-clock-history"></i> Historial de exámenes</h4>
-        <ul class="list-group">
-          <li class="list-group-item d-flex justify-content-between">
-            <span>Simulacro PUCP</span>
-            <span class="text-success">85%</span>
-          </li>
-          <li class="list-group-item d-flex justify-content-between">
-            <span>Examen San Marcos - Ciencias</span>
-            <span class="text-success">78%</span>
-          </li>
-          <li class="list-group-item d-flex justify-content-between">
-            <span>Simulacro UNI</span>
-            <span class="text-success">88%</span>
-          </li>
-        </ul>
       </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Inicio</a></li>
+            <li class="current">Mi Perfil</li>
+          </ol>
+        </div>
+      </nav>
     </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-lg-4" data-aos="fade-up">
+            <div class="card shadow-sm">
+              <div class="card-body text-center">
+                <img id="preview" src="assets/img/perfil.jpg" alt="Foto de perfil" 
+                     class="img-fluid rounded-3 mb-4" style="width: 200px; height: 200px; object-fit: cover;">
+                <h3 class="mb-2">Bryan Yovera</h3>
+                <p class="text-muted mb-4">Estudiante Premium</p>
+                <div class="d-grid gap-2">
+                  <a href="editar_perfil.html" class="btn btn-success"><i class="bi bi-pencil-square"></i> Editar Perfil</a>
+                  <label for="fotoPerfil" class="btn btn-outline-success"><i class="bi bi-upload"></i> Cambiar Foto</label>
+                  <input class="form-control d-none" type="file" id="fotoPerfil" accept="image/*">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+            <div class="card shadow-sm mb-4">
+              <div class="card-body">
+                <h4 class="card-title"><i class="bi bi-bar-chart-line"></i> Tu Progreso</h4>
+                <div class="row g-4 mt-2">
+                  <div class="col-md-4">
+                    <div class="text-center p-4 rounded-3" style="background-color: var(--accent-color); color: white;">
+                      <h6>Exámenes completados</h6>
+                      <p class="display-6 fw-bold mb-0">12</p>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="text-center p-4 rounded-3" style="background-color: var(--accent-color); color: white;">
+                      <h6>Puntaje promedio</h6>
+                      <p class="display-6 fw-bold mb-0">82%</p>
+                    </div>
+                  </div>
+                  <div class="col-md-4">
+                    <div class="text-center p-4 rounded-3" style="background-color: var(--accent-color); color: white;">
+                      <h6>Ranking actual</h6>
+                      <p class="display-6 fw-bold mb-0">#1</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="card shadow-sm" data-aos="fade-up" data-aos-delay="200">
+              <div class="card-body">
+                <h4 class="card-title"><i class="bi bi-clock-history"></i> Historial de exámenes</h4>
+                <div class="table-responsive">
+                  <table class="table table-hover">
+                    <thead>
+                      <tr>
+                        <th>Examen</th>
+                        <th>Fecha</th>
+                        <th>Puntaje</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Simulacro PUCP</td>
+                        <td>15/03/2025</td>
+                        <td><span class="badge bg-success">85%</span></td>
+                      </tr>
+                      <tr>
+                        <td>Examen San Marcos - Ciencias</td>
+                        <td>10/03/2025</td>
+                        <td><span class="badge bg-success">78%</span></td>
+                      </tr>
+                      <tr>
+                        <td>Simulacro UNI</td>
+                        <td>05/03/2025</td>
+                        <td><span class="badge bg-success">88%</span></td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- FOOTER -->
-  <footer class="text-center py-4 bg-light">
-    <p class="mb-0">© 2025 EduRank - Todos los derechos reservados</p>
+  <footer id="footer" class="footer position-relative light-background">
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">EduRank</strong> <span>Todos los derechos reservados</span></p>
+    </div>
   </footer>
 
-  <!-- JS -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/js/main.js"></script>
 
-  <!-- SCRIPT para vista previa de imagen -->
   <script>
     const inputFoto = document.getElementById('fotoPerfil');
     const preview = document.getElementById('preview');
 
-    inputFoto.addEventListener('change', function () {
+    inputFoto.addEventListener('change', function() {
       const file = this.files[0];
       if (file) {
         const reader = new FileReader();
-        reader.onload = function (e) {
+        reader.onload = function(e) {
           preview.src = e.target.result;
         };
         reader.readAsDataURL(file);
       }
     });
   </script>
-
 </body>
 </html>

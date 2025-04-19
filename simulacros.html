@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulacros - EduRank</title>
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/css/main.css" rel="stylesheet" />
+</head>
+
+<body>
+  <!-- NAVBAR COMPLETA -->
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+      <!-- Logo -->
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <h1 class="sitename">EduRank</h1>
+      </a>
+
+      <!-- Menú -->
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+
+          <!-- Dropdown: Exámenes -->
+          <li class="dropdown">
+            <a href="#" class="active"><span>Exámenes</span> <i class="bi bi-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="examenes.html">Ver exámenes de admisión</a></li>
+              <li><a href="precios.html">Precios</a></li>
+              <li><a href="mis_examenes.html">Mis Exámenes</a></li>
+            </ul>
+          </li>
+          <li><a href="nosotros.html">Sobre nosotros</a></li>
+          <li><a href="contactanos.html">Contáctanos</a></li>
+
+          <!-- Mi Perfil Dropdown -->
+          <li class="dropdown">
+            <a href="mi_perfil.html"><span>Mi Perfil</span> <i class="bi bi-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="editar_perfil.html"><i class="bi bi-person me-2"></i>Editar perfil</a></li>
+              <li><a href="#" class="logout-link"><i class="bi bi-box-arrow-right me-2"></i>Cerrar sesión</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+    </div>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="container my-5 pt-5">
+    <!-- Simulacros Disponibles -->
+    <div class="row g-4">
+      <!-- Simulacro Gratuito -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm">
+          <div class="position-relative">
+            <img src="https://images.pexels.com/photos/4778611/pexels-photo-4778611.jpeg" class="card-img-top" alt="Simulacro de examen">
+            <span class="position-absolute top-0 end-0 badge bg-success m-2">GRATIS</span>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Simulacro UNMSM 2024-I</h5>
+            <p class="card-text">Accede a 5 preguntas con explicaciones en video y descubre tu nivel de preparación.</p>
+            <ul class="list-unstyled mb-4">
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>5 preguntas de muestra</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>Videos explicativos</li>
+              <li><i class="bi bi-check-circle-fill text-success me-2"></i>Retroalimentación básica</li>
+            </ul>
+            <div class="d-grid">
+              <button class="btn" style="background-color: #57cc83; color: white;">Comenzar Simulacro</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simulacro Premium -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-primary">
+          <div class="position-relative">
+            <img src="https://images.pexels.com/photos/4778621/pexels-photo-4778621.jpeg" class="card-img-top" alt="Simulacro premium">
+            <span class="position-absolute top-0 end-0 badge bg-primary m-2">PREMIUM</span>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Simulacro UNI 2024-I Completo</h5>
+            <p class="card-text">Examen completo con todas las preguntas y soluciones detalladas en video.</p>
+            <ul class="list-unstyled mb-4">
+              <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Examen completo</li>
+              <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Videos explicativos</li>
+              <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Ranking entre usuarios</li>
+            </ul>
+            <div class="d-grid">
+              <button class="btn btn-primary">Acceder (Premium)</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Simulacro Corporativo -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-dark">
+          <div class="position-relative">
+            <img src="https://images.pexels.com/photos/4778619/pexels-photo-4778619.jpeg" class="card-img-top" alt="Simulacro corporativo">
+            <span class="position-absolute top-0 end-0 badge bg-dark m-2">CORPORATIVO</span>
+          </div>
+          <div class="card-body">
+            <h5 class="card-title">Pack PUCP 2024 Academia</h5>
+            <p class="card-text">Seguimiento completo para grupos de estudiantes con panel administrativo.</p>
+            <ul class="list-unstyled mb-4">
+              <li><i class="bi bi-check-circle-fill text-dark me-2"></i>Acceso para 100 estudiantes</li>
+              <li><i class="bi bi-check-circle-fill text-dark me-2"></i>Panel de administración</li>
+              <li><i class="bi bi-check-circle-fill text-dark me-2"></i>Reportes detallados</li>
+            </ul>
+            <div class="d-grid">
+              <button class="btn btn-dark">Contactar para Corporativo</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Estadísticas y Progreso -->
+    <div class="row mt-5">
+      <div class="col-12">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h5 class="card-title"><i class="bi bi-graph-up me-2"></i>Tu Progreso</h5>
+            <div class="row mt-4">
+              <div class="col-md-3 text-center">
+                <h3 class="text-primary">85%</h3>
+                <p class="text-muted">Promedio General</p>
+              </div>
+              <div class="col-md-3 text-center">
+                <h3 class="text-success">12</h3>
+                <p class="text-muted">Simulacros Completados</p>
+              </div>
+              <div class="col-md-3 text-center">
+                <h3 class="text-info">8</h3>
+                <p class="text-muted">Posición en Ranking</p>
+              </div>
+              <div class="col-md-3 text-center">
+                <h3 class="text-warning">24h</h3>
+                <p class="text-muted">Tiempo de Estudio</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="text-center py-4 bg-light mt-5">
+    <p class="mb-0">© 2025 EduRank - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

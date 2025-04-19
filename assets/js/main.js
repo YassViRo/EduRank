@@ -10,6 +10,30 @@
   "use strict";
 
   /**
+   * Template inheritance
+   */
+  async function loadTemplate() {
+    try {
+      const response = await fetch('maestra.html');
+      const html = await response.text();
+      const parser = new DOMParser();
+      const doc = parser.parseFromString(html, 'text/html');
+      
+      // Get header and footer from master template
+      const masterHeader = doc.querySelector('header').outerHTML;
+      const masterFooter = doc.querySelector('footer').outerHTML;
+      
+      // Insert header and footer
+      document.getElementById('header-placeholder').innerHTML = masterHeader;
+      document.getElementById('footer-placeholder').innerHTML = masterFooter;
+    } catch (error) {
+      console.error('Error loading template:', error);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', loadTemplate);
+
+  /**
    * Apply .scrolled class to the body as the page is scrolled down
    */
   function toggleScrolled() {
@@ -55,6 +79,17 @@
       this.parentNode.nextElementSibling.classList.toggle('dropdown-active');
       e.stopImmediatePropagation();
     });
+  });
+
+  /**
+   * Handle logout
+   */
+  document.querySelector('.logout-link')?.addEventListener('click', function(e) {
+    e.preventDefault();
+    // Add your logout logic here
+    // For example:
+    // await logout();
+    window.location.href = 'login.html';
   });
 
   /**

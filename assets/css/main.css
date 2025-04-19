@@ -1974,9 +1974,23 @@ section,
   background: color-mix(in srgb, var(--accent-color), transparent 20%);
 }
 
-/*--------------------------------------------------------------
-# Starter Section Section
---------------------------------------------------------------*/
-.starter-section {
-  /* Add your styles here */
+
+
+/* Add these styles to your existing main.css */
+
+/* Mi Perfil dropdown styles */
+.navmenu .dropdown-menu a i {
+  font-size: 1.2rem;
+  margin-right: 10px;
+  vertical-align: middle;
 }
+
+.navmenu .dropdown-menu a.logout-link {
+  color: #dc3545;
+}
+
+.navmenu .dropdown-menu a.logout-link:hover {
+  background-color: #dc354510;
+}
+
+/* Rest of your existing CSS remains unchanged */
