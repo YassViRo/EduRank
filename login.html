@@ -17,8 +17,32 @@
 </head>
 
 <body>
-  <!-- Header Placeholder -->
-  <div id="header-placeholder"></div>
+  <!-- NAVBAR -->
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center">
+      <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <h1 class="sitename">EduRank</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+  
+          <!-- Dropdown: Exámenes -->
+          <li class="dropdown">
+            <a href="#"><span>Exámenes</span> <i class="bi bi-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="examenes.html">Ver exámenes de admisión</a></li>
+              <li><a href="precios.html">Precios</a></li>
+              <li><a href="mis_examenes.html">Mis Exámenes</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <a class="btn-getstarted" href="register.html">Registrarse</a>
+    </div>
+  </header>
 
   <!-- FORMULARIO LOGIN -->
   <main class="auth-container">
@@ -52,13 +76,10 @@
                 </div>
               </div>
 
-              <div class="d-flex justify-content-between mb-4">
-                <div class="form-check">
-                  <input class="form-check-input" type="checkbox" id="remember">
-                  <label class="form-check-label" for="remember">Recordarme</label>
-                </div>
+              <div class="text-center mb-4">
                 <a href="olvidaste_contraseña.html" class="auth-link">¿Olvidaste tu contraseña?</a>
               </div>
+              
 
               <button type="submit" class="btn btn-primary w-100 py-2 mb-4">Ingresar</button>
 
@@ -72,15 +93,9 @@
     </div>
   </main>
 
-  <!-- Footer Placeholder -->
-  <div id="footer-placeholder"></div>
-
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/js/main.js"></script>
-  <script>
-    document.addEventListener('DOMContentLoaded', loadTemplate);
-  </script>
 </body>
 </html>

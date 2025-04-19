@@ -1,7 +1,10 @@
 ######################### NOTAS #########################
 V-1.3
-- editar_perfil.html, mi_perfil.html y simulacros.html NO TIENEN LA HERENCIA DE MAESTRA.HTML
+- login.html, register.html, simulacros.html, detalle_examen, simulacros NO TIENEN LA HERENCIA DE MAESTRA.HTML
 
+
+- BOTÓN DE LOGUARSE (NO VISIBLE) EN:
+mis_examenes.html, mi_perfil.html, editar_perfil.html
 
 
 ######################### GITHUB #########################

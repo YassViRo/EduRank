@@ -35,6 +35,8 @@
       <nav id="navmenu" class="navmenu">
         <ul>
           <li><a href="index.html">Inicio</a></li>
+  
+          <!-- Dropdown: Exámenes -->
           <li class="dropdown">
             <a href="#"><span>Exámenes</span> <i class="bi bi-chevron-down"></i></a>
             <ul class="dropdown-menu">
@@ -43,18 +45,18 @@
               <li><a href="mis_examenes.html">Mis Exámenes</a></li>
             </ul>
           </li>
-          <li><a href="nosotros.html">Sobre nosotros</a></li>
-          <li><a href="contactanos.html">Contáctanos</a></li>
           
-          <!-- Mi Perfil Dropdown -->
-          <li class="dropdown">
-            <a href="mi_perfil.html"><span>Mi Perfil</span> <i class="bi bi-chevron-down"></i></a>
-            <ul class="dropdown-menu">
-              <li><a href="editar_perfil.html"><i class="bi bi-person me-2"></i>Editar perfil</a></li>
-              <li><a href="#" class="logout-link"><i class="bi bi-box-arrow-right me-2"></i>Cerrar sesión</a></li>
-            </ul>
-          </li>
+            <!-- Mi Perfil Dropdown -->
+            <li class="dropdown">
+              <a href="#"><span>Mi perfil</span> <i class="bi bi-chevron-down"></i></a>
+              <ul class="dropdown-menu">
+                <li><a href="mi_perfil.html"><i class="bi bi-person me-2"></i>Ver mi perfil</a></li>
+                <li><a href="editar_perfil.html"><i class="bi bi-person me-2"></i>Editar perfil</a></li>
+                <li><a href="#" class="logout-link"><i class="bi bi-box-arrow-right me-2"></i>Cerrar sesión</a></li>
+              </ul>
+            </li>
         </ul>
+  
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
     </div>
@@ -84,11 +86,11 @@
 
     <section class="section">
       <div class="container">
-        <div class="row mb-4">
+        <div class="row mb-4 d-flex align-items-stretch">
           <div class="col-lg-4" data-aos="fade-up">
-            <div class="card shadow-sm">
+            <div class="card shadow-sm h-100">
               <div class="card-body text-center">
-                <img id="preview" src="assets/img/perfil.jpg" alt="Foto de perfil" 
+                <img id="preview" src="assets/img/avatar_masculino.png" alt="Foto de perfil" 
                      class="img-fluid rounded-3 mb-4" style="width: 200px; height: 200px; object-fit: cover;">
                 <h3 class="mb-2">Bryan Yovera</h3>
                 <p class="text-muted mb-4">Estudiante Premium</p>
@@ -100,7 +102,7 @@
               </div>
             </div>
           </div>
-
+      
           <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
             <div class="card shadow-sm mb-4">
               <div class="card-body">
@@ -127,7 +129,7 @@
                 </div>
               </div>
             </div>
-
+      
             <div class="card shadow-sm" data-aos="fade-up" data-aos-delay="200">
               <div class="card-body">
                 <h4 class="card-title"><i class="bi bi-clock-history"></i> Historial de exámenes</h4>
@@ -164,6 +166,7 @@
           </div>
         </div>
       </div>
+      
     </section>
   </main>
 

@@ -25,6 +25,29 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    .whatsapp-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px;
+      background-color: #25D366;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+      margin-top: 20px;
+    }
+    .whatsapp-link:hover {
+      background-color: #128C7E;
+      color: white;
+    }
+    .whatsapp-link img {
+      width: 24px;
+      height: 24px;
+    }
+  </style>
 </head>
 
 <body class="index-page">
@@ -85,6 +108,17 @@
                 <h3>Email</h3>
                 <p>grupo05negocios@gmail.com</p>
               </div>
+            </div>
+
+            <div class="info-item" data-aos="fade-up" data-aos-delay="600">
+              <h3>Comunícate con nosotros ahora</h3>
+              <a href="https://wa.me/51923504595?text=Hola,%20me%20gustaría%20obtener%20información%20sobre%20EduRank" 
+                 class="whatsapp-link"
+                 target="_blank" 
+                 rel="noopener noreferrer">
+                <img src="assets/img/whatsapp.png" alt="WhatsApp">
+                Chatear por WhatsApp
+              </a>
             </div>
           </div>
 
