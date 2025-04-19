@@ -1,0 +1,75 @@
+{% extends "maestra.html" %}
+{% block title %}Simulacros - EduRank{% endblock %}
+
+{% block content %}
+<main class="container my-5 pt-5">
+  <!-- Simulacros Disponibles -->
+  <div class="row g-4">
+    <!-- Simulacro Gratuito -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm">
+        <div class="position-relative">
+          <img src="https://images.pexels.com/photos/4778611/pexels-photo-4778611.jpeg" class="card-img-top" alt="Simulacro de examen">
+          <span class="position-absolute top-0 end-0 badge bg-success m-2">GRATIS</span>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Simulacro UNMSM 2024-I</h5>
+          <p class="card-text">Accede a 5 preguntas con explicaciones en video y descubre tu nivel de preparación.</p>
+          <ul class="list-unstyled mb-4">
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>5 preguntas de muestra</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Videos explicativos</li>
+            <li><i class="bi bi-check-circle-fill text-success me-2"></i>Retroalimentación básica</li>
+          </ul>
+          <div class="d-grid">
+            <button class="btn btn-success">Comenzar Simulacro</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simulacro Premium -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm border-primary">
+        <div class="position-relative">
+          <img src="https://images.pexels.com/photos/4778621/pexels-photo-4778621.jpeg" class="card-img-top" alt="Simulacro premium">
+          <span class="position-absolute top-0 end-0 badge bg-primary m-2">PREMIUM</span>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Simulacro UNI 2024-I Completo</h5>
+          <p class="card-text">Examen completo con todas las preguntas y soluciones detalladas en video.</p>
+          <ul class="list-unstyled mb-4">
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Examen completo</li>
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Videos explicativos</li>
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i>Ranking entre usuarios</li>
+          </ul>
+          <div class="d-grid">
+            <button class="btn btn-primary">Acceder (Premium)</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Simulacro Corporativo -->
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm border-dark">
+        <div class="position-relative">
+          <img src="https://images.pexels.com/photos/4778619/pexels-photo-4778619.jpeg" class="card-img-top" alt="Simulacro corporativo">
+          <span class="position-absolute top-0 end-0 badge bg-dark m-2">CORPORATIVO</span>
+        </div>
+        <div class="card-body">
+          <h5 class="card-title">Pack PUCP 2024 Academia</h5>
+          <p class="card-text">Seguimiento completo para grupos de estudiantes con panel administrativo.</p>
+          <ul class="list-unstyled mb-4">
+            <li><i class="bi bi-check-circle-fill text-dark me-2"></i>Acceso para 100 estudiantes</li>
+            <li><i class="bi bi-check-circle-fill text-dark me-2"></i>Panel de administración</li>
+            <li><i class="bi bi-check-circle-fill text-dark me-2"></i>Reportes detallados</li>
+          </ul>
+          <div class="d-grid">
+            <button class="btn btn-dark">Contactar para Corporativo</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}

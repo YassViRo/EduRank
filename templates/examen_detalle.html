@@ -1,0 +1,43 @@
+{% extends "maestra.html" %}
+
+{% block title %}Detalle de Examen - EduRank{% endblock %}
+
+{% block content %}
+<main class="container mt-5 pt-5">
+  <div class="row align-items-center g-5">
+    <div class="col-md-6">
+      <img src="{{ url_for('static', filename='img/examen.jpg') }}" alt="Examen PUCP" class="img-fluid rounded shadow-sm">
+    </div>
+
+    <div class="col-md-6">
+      <h2 class="mb-3"><i class="bi bi-book"></i> Examen de Admisión PUCP</h2>
+      <span class="badge bg-success mb-2">Categoría: Derecho</span>
+
+      <div class="mb-3">
+        <p><i class="bi bi-laptop"></i> <strong>Modalidad:</strong> Simulacro online</p>
+      </div>
+
+      <div class="mb-3">
+        <h5 class="fw-semibold"><i class="bi bi-list-check"></i> ¿Qué incluye?</h5>
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">✔️ 60 preguntas tipo admisión</li>
+          <li class="list-group-item">✔️ Claves y soluciones explicadas</li>
+          <li class="list-group-item">✔️ Simulación de tiempo real</li>
+          <li class="list-group-item">✔️ Resultado con puntaje y ranking</li>
+        </ul>
+      </div>
+
+      <div class="mb-4">
+        <h5 class="fw-semibold"><i class="bi bi-info-circle"></i> Descripción</h5>
+        <p>Simulacro del examen PUCP con preguntas enfocadas en matemáticas, lectura y redacción. Ideal para prepararte con contenido realista, claro y explicado.</p>
+      </div>
+
+      <div class="text-center">
+        <a href="#" class="btn btn-success btn-lg w-100">
+          <i class="bi bi-cart-fill"></i> Comprar Examen
+        </a>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}

@@ -1,0 +1,126 @@
+{% extends "maestra.html" %}
+
+{% block title %}Mi Perfil - EduRank{% endblock %}
+
+{% block content %}
+<div class="page-title" data-aos="fade">
+  <div class="heading">
+    <div class="container">
+      <div class="row d-flex justify-content-center text-center">
+        <div class="col-lg-8">
+          <h1>Mi Perfil</h1>
+          <p class="mb-0">Gestiona tu información personal y revisa tu progreso académico</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <nav class="breadcrumbs">
+    <div class="container">
+      <ol>
+        <li><a href="{{ url_for('index') }}">Inicio</a></li>
+        <li class="current">Mi Perfil</li>
+      </ol>
+    </div>
+  </nav>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="row mb-4 d-flex align-items-stretch">
+      <div class="col-lg-4" data-aos="fade-up">
+        <div class="card shadow-sm h-100">
+          <div class="card-body text-center">
+            <img id="preview" src="{{ url_for('static', filename='img/avatar_masculino.png') }}" alt="Foto de perfil" 
+                 class="img-fluid rounded-3 mb-4" style="width: 200px; height: 200px; object-fit: cover;">
+            <h3 class="mb-2">Bryan Yovera</h3>
+            <p class="text-muted mb-4">Estudiante Premium</p>
+            <div class="d-grid gap-2">
+              <a href="{{ url_for('editar_perfil') }}" class="btn btn-success"><i class="bi bi-pencil-square"></i> Editar Perfil</a>
+              <label for="fotoPerfil" class="btn btn-outline-success"><i class="bi bi-upload"></i> Cambiar Foto</label>
+              <input class="form-control d-none" type="file" id="fotoPerfil" accept="image/*">
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="card shadow-sm mb-4">
+          <div class="card-body">
+            <h4 class="card-title"><i class="bi bi-bar-chart-line"></i> Tu Progreso</h4>
+            <div class="row g-4 mt-2">
+              <div class="col-md-4">
+                <div class="text-center p-4 rounded-3" style="background-color: var(--accent-color); color: white;">
+                  <h6>Exámenes completados</h6>
+                  <p class="display-6 fw-bold mb-0">12</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="text-center p-4 rounded-3" style="background-color: var(--accent-color); color: white;">
+                  <h6>Puntaje promedio</h6>
+                  <p class="display-6 fw-bold mb-0">82%</p>
+                </div>
+              </div>
+              <div class="col-md-4">
+                <div class="text-center p-4 rounded-3" style="background-color: var(--accent-color); color: white;">
+                  <h6>Ranking actual</h6>
+                  <p class="display-6 fw-bold mb-0">#1</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card shadow-sm" data-aos="fade-up" data-aos-delay="200">
+          <div class="card-body">
+            <h4 class="card-title"><i class="bi bi-clock-history"></i> Historial de exámenes</h4>
+            <div class="table-responsive">
+              <table class="table table-hover">
+                <thead>
+                  <tr>
+                    <th>Examen</th>
+                    <th>Fecha</th>
+                    <th>Puntaje</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Simulacro PUCP</td>
+                    <td>15/03/2025</td>
+                    <td><span class="badge bg-success">85%</span></td>
+                  </tr>
+                  <tr>
+                    <td>Examen San Marcos - Ciencias</td>
+                    <td>10/03/2025</td>
+                    <td><span class="badge bg-success">78%</span></td>
+                  </tr>
+                  <tr>
+                    <td>Simulacro UNI</td>
+                    <td>05/03/2025</td>
+                    <td><span class="badge bg-success">88%</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  const inputFoto = document.getElementById('fotoPerfil');
+  const preview = document.getElementById('preview');
+
+  inputFoto?.addEventListener('change', function() {
+    const file = this.files[0];
+    if (file) {
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        preview.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+  });
+</script>
+{% endblock %}

@@ -1,0 +1,60 @@
+{% extends "maestra.html" %}
+
+{% block title %}Editar Perfil - EduRank{% endblock %}
+
+{% block content %}
+<main class="container my-5 pt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-8">
+      <div class="card shadow-sm">
+        <div class="card-header text-center bg-white">
+          <h3 class="mb-0"><i class="bi bi-person-gear"></i> Editar Perfil</h3>
+          <p class="text-muted mb-0">Modifica tu información personal y de acceso</p>
+        </div>
+
+        <div class="card-body">
+          <form action="#" method="post">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="nombres" class="form-label">Nombres</label>
+                <input type="text" class="form-control" id="nombres" placeholder="Bryan" required>
+              </div>
+
+              <div class="col-md-6">
+                <label for="apellidos" class="form-label">Apellidos</label>
+                <input type="text" class="form-control" id="apellidos" placeholder="Yovera" required>
+              </div>
+
+              <div class="col-12">
+                <label for="correo" class="form-label">Correo electrónico</label>
+                <input type="email" class="form-control" id="correo" placeholder="ejemplo@correo.com" required>
+              </div>
+
+              <div class="col-md-6">
+                <label for="contrasena" class="form-label">Nueva contraseña</label>
+                <input type="password" class="form-control" id="contrasena" placeholder="********">
+                <small class="text-muted">Déjalo en blanco si no deseas cambiarla</small>
+              </div>
+
+              <div class="col-md-6">
+                <label for="confirmar" class="form-label">Confirmar contraseña</label>
+                <input type="password" class="form-control" id="confirmar" placeholder="********">
+              </div>
+            </div>
+
+            <div class="d-grid mt-4">
+              <button type="submit" class="btn btn-success">Guardar cambios</button>
+            </div>
+
+            <div class="text-center mt-3">
+              <a href="{{ url_for('mi_perfil') }}" class="text-decoration-none">
+                <i class="bi bi-arrow-left"></i> Cancelar y volver
+              </a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}

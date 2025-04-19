@@ -1,0 +1,83 @@
+{% extends 'maestra.html' %}
+
+{% block content %}
+<main class="auth-container">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-5">
+        <div class="auth-card">
+          <div class="text-center mb-4">
+            <h2 class="auth-title">Recuperar Contraseña</h2>
+            <p class="auth-subtitle">Ingresa tu correo para recuperar tu cuenta</p>
+          </div>
+
+          <form action="#" method="post" class="auth-form php-email-form" id="resetForm">
+            <!-- Paso 1: Ingreso de correo -->
+            <div id="step1">
+              <div class="mb-4">
+                <label for="email" class="form-label">Correo electrónico</label>
+                <div class="input-group">
+                  <span class="input-group-text">
+                    <i class="bi bi-envelope"></i>
+                  </span>
+                  <input type="email" class="form-control with-icon" id="email" placeholder="nombre@gmail.com" required>
+                </div>
+              </div>
+
+              <button type="button" class="btn btn-primary w-100 py-2 mb-4" onclick="sendVerificationCode()">Enviar código de verificación</button>
+            </div>
+
+            <!-- Paso 2: Código + nueva contraseña -->
+            <div id="step2" style="display: none;">
+              <div class="mb-4">
+                <label for="verificationCode" class="form-label">Código de verificación</label>
+                <div class="input-group">
+                  <span class="input-group-text">
+                    <i class="bi bi-shield-lock"></i>
+                  </span>
+                  <input type="text" class="form-control with-icon" id="verificationCode" placeholder="Ingresa el código de 6 dígitos" required>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label for="newPassword" class="form-label">Nueva contraseña</label>
+                <div class="input-group">
+                  <span class="input-group-text">
+                    <i class="bi bi-lock"></i>
+                  </span>
+                  <input type="password" class="form-control with-icon" id="newPassword" placeholder="Ingresa tu nueva contraseña" required disabled>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label for="confirmPassword" class="form-label">Confirmar contraseña</label>
+                <div class="input-group">
+                  <span class="input-group-text">
+                    <i class="bi bi-lock-fill"></i>
+                  </span>
+                  <input type="password" class="form-control with-icon" id="confirmPassword" placeholder="Confirma tu nueva contraseña" required disabled>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary w-100 py-2 mb-4">Cambiar contraseña</button>
+            </div>
+
+            <p class="text-center mb-0">
+              ¿Recordaste tu contraseña? <a href="{{ url_for('login') }}" class="auth-link">Inicia sesión aquí</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<script>
+  function sendVerificationCode() {
+    document.getElementById('step1').style.display = 'none';
+    document.getElementById('step2').style.display = 'block';
+    document.getElementById('newPassword').disabled = false;
+    document.getElementById('confirmPassword').disabled = false;
+  }
+</script>
+{% endblock %}

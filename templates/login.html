@@ -1,0 +1,52 @@
+{% extends "maestra.html" %}
+
+{% block title %}Iniciar Sesión - EduRank{% endblock %}
+
+{% block content %}
+<main class="auth-container py-5">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-5">
+        <div class="auth-card">
+          <div class="text-center mb-4">
+            <h2 class="auth-title">Iniciar Sesión</h2>
+            <p class="auth-subtitle">Accede a tu cuenta de EduRank</p>
+          </div>
+
+          <form action="dashboard.html" method="post" class="auth-form php-email-form">
+            <div class="mb-4">
+              <label for="email" class="form-label">Correo electrónico</label>
+              <div class="input-group">
+                <span class="input-group-text">
+                  <i class="bi bi-envelope"></i>
+                </span>
+                <input type="email" class="form-control with-icon" id="email" placeholder="nombre@ejemplo.com" required>
+              </div>
+            </div>
+
+            <div class="mb-4">
+              <label for="password" class="form-label">Contraseña</label>
+              <div class="input-group">
+                <span class="input-group-text">
+                  <i class="bi bi-lock"></i>
+                </span>
+                <input type="password" class="form-control with-icon" id="password" placeholder="Tu contraseña" required>
+              </div>
+            </div>
+
+            <div class="text-center mb-4">
+              <a href="{{ url_for('olvidaste_contraseña') }}" class="auth-link">¿Olvidaste tu contraseña?</a>
+            </div>
+
+            <button type="submit" class="btn btn-primary w-100 py-2 mb-4">Ingresar</button>
+
+            <p class="text-center mb-0">
+              ¿No tienes una cuenta? <a href="{{ url_for('register') }}" class="auth-link">Regístrate aquí</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+{% endblock %}

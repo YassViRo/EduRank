@@ -1,0 +1,86 @@
+{% extends "maestra.html" %}
+{% block title %}Precios - EduRank{% endblock %}
+
+{% block content %}
+<main class="main">
+  <!-- Page Title -->
+  <div class="page-title" data-aos="fade">
+    <div class="heading">
+      <div class="container">
+        <div class="row d-flex justify-content-center text-center">
+          <div class="col-lg-8">
+            <h1>Planes y Precios</h1>
+            <p class="mb-0">Elige el plan que mejor se adapte a tus necesidades y comienza tu preparación para el examen de admisión.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="breadcrumbs">
+      <div class="container">
+        <ol>
+          <li><a href="index.html">Inicio</a></li>
+          <li class="current">Precios</li>
+        </ol>
+      </div>
+    </nav>
+  </div>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="pricing section">
+    <div class="container">
+      <div class="row justify-content-center align-items-center gy-3">
+        <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="pricing-item featured text-center">
+            <h3>Gratuito</h3>
+            <h4><sup>S/</sup>0<span> / mes</span></h4>
+            <ul>
+              <li>1 examen real a elección</li>
+              <li>5 preguntas con videos explicativos</li>
+              <li>Acceso a foros de discusión</li>
+              <li class="na">Simulacros semanales</li>
+              <li class="na">Ranking entre usuarios</li>
+            </ul>
+            <div class="btn-wrap">
+              <a href="{{ url_for('login') }}" class="btn-buy">Empezar Gratis</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="pricing-item text-center">
+            <h3>Premium</h3>
+            <h4><sup>S/</sup>70<span> / mes</span></h4>
+            <ul>
+              <li>3 exámenes reales por mes</li>
+              <li>Simulacros semanales</li>
+              <li>Videos explicativos completos</li>
+              <li>Seguimiento personalizado</li>
+              <li>Ranking entre usuarios</li>
+            </ul>
+            <div class="btn-wrap">
+              <a href="#" class="btn-buy">Suscribirse</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-xl-3 col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+          <div class="pricing-item text-center">
+            <h3>Corporativo</h3>
+            <h4><sup>S/</sup>600<span> / mes</span></h4>
+            <ul>
+              <li>Beneficios Premium</li>
+              <li>Hasta 100 estudiantes</li>
+              <li>Panel administrativo</li>
+              <li>Reportes detallados</li>
+              <li>Soporte prioritario</li>
+            </ul>
+            <div class="btn-wrap">
+              <a href="#" class="btn-buy">Contactar</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+{% endblock %}

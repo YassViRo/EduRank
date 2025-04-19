@@ -1,0 +1,104 @@
+
+{% extends "maestra.html" %}
+
+{% block title %}Mis Exámenes - EduRank{% endblock %}
+
+{% block content %}
+<div class="page-title" data-aos="fade">
+  <div class="heading">
+    <div class="container">
+      <div class="row d-flex justify-content-center text-center">
+        <div class="col-lg-8">
+          <h1>Mis Exámenes</h1>
+          <p class="mb-0">Accede a todos tus exámenes y simulacros comprados</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <nav class="breadcrumbs">
+    <div class="container">
+      <ol>
+        <li><a href="{{ url_for('index') }}">Inicio</a></li>
+        <li><a href="{{ url_for('examenes') }}">Exámenes</a></li>
+        <li class="current">Mis Exámenes</li>
+      </ol>
+    </div>
+  </nav>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-6 col-lg-4" data-aos="fade-up">
+        <div class="course-item h-100">
+          <img src="{{ url_for('static', filename='img/pucmm.jpg') }}" class="img-fluid" alt="Examen PUCP">
+          <div class="course-content">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <p class="category">Derecho</p>
+              <p class="price">05/04/2025</p>
+            </div>
+            <h3><a href="#">Examen de Admisión PUCP</a></h3>
+            <div class="trainer d-flex justify-content-between align-items-center">
+              <div class="trainer-profile d-flex align-items-center">
+                <a href="#" class="btn btn-success btn-sm">
+                  <i class="bi bi-eye"></i> Ver examen
+                </a>
+              </div>
+              <div class="trainer-rank d-flex align-items-center">
+                <i class="bi bi-check-circle-fill text-success"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="course-item h-100">
+          <img src="{{ url_for('static', filename='img/UNMSM.jpg') }}" class="img-fluid" alt="Examen UNMSM">
+          <div class="course-content">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <p class="category">Ciencias</p>
+              <p class="price">12/03/2025</p>
+            </div>
+            <h3><a href="#">Examen Ciencias - UNMSM</a></h3>
+            <div class="trainer d-flex justify-content-between align-items-center">
+              <div class="trainer-profile d-flex align-items-center">
+                <a href="#" class="btn btn-success btn-sm">
+                  <i class="bi bi-eye"></i> Ver examen
+                </a>
+              </div>
+              <div class="trainer-rank d-flex align-items-center">
+                <i class="bi bi-check-circle-fill text-success"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="course-item h-100">
+          <img src="{{ url_for('static', filename='img/uni.jpg') }}" class="img-fluid" alt="Simulacro UNI">
+          <div class="course-content">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+              <p class="category">Ingeniería</p>
+              <p class="price">01/03/2025</p>
+            </div>
+            <h3><a href="#">Simulacro UNI</a></h3>
+            <div class="trainer d-flex justify-content-between align-items-center">
+              <div class="trainer-profile d-flex align-items-center">
+                <a href="#" class="btn btn-success btn-sm">
+                  <i class="bi bi-eye"></i> Ver examen
+                </a>
+              </div>
+              <div class="trainer-rank d-flex align-items-center">
+                <i class="bi bi-check-circle-fill text-success"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+{% endblock %}

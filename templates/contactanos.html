@@ -1,0 +1,126 @@
+{% extends "maestra.html" %}
+
+{% block title %}Contáctanos - EduRank{% endblock %}
+
+{% block content %}
+  <div class="page-title" data-aos="fade">
+    <div class="heading">
+      <div class="container">
+        <div class="row d-flex justify-content-center text-center">
+          <div class="col-lg-8">
+            <h1>Contáctanos</h1>
+            <p class="mb-0">¿Tienes dudas sobre nuestra plataforma? ¿Necesitas ayuda con tu preparación? Estamos aquí para ayudarte a alcanzar tu meta de ingresar a la universidad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <nav class="breadcrumbs">
+      <div class="container">
+        <ol>
+          <li><a href="{{ url_for('index') }}">Inicio</a></li>
+          <li class="current">Contáctanos</li>
+        </ol>
+      </div>
+    </nav>
+  </div>
+
+  <section id="contact" class="contact section">
+    <div class="mb-5" data-aos="fade-up" data-aos-delay="200">
+      <iframe style="border:0; width: 100%; height: 300px;" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3961.575762754098!2d-79.8962071!3d-6.7724223!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x904cef232f5b6c35%3A0x9a7e8d53fadd98e8!2sAv.%20San%20Jos%C3%A9mar%C3%ADa%20Escriv%C3%A1%20de%20Balaguer%20855%2C%20Chiclayo%2014001!5e0!3m2!1ses!2spe!4v1709850008088!5m2!1ses!2spe" frameborder="0" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="row gy-4">
+        <div class="col-lg-4">
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+            <i class="bi bi-geo-alt flex-shrink-0"></i>
+            <div>
+              <h3>Dirección</h3>
+              <p>Av. San Josémaría Escrivá de Balaguer 855, Chiclayo</p>
+            </div>
+          </div>
+
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+            <i class="bi bi-telephone flex-shrink-0"></i>
+            <div>
+              <h3>Teléfono</h3>
+              <p>+51 923 504 595</p>
+            </div>
+          </div>
+
+          <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="500">
+            <i class="bi bi-envelope flex-shrink-0"></i>
+            <div>
+              <h3>Email</h3>
+              <p>grupo05negocios@gmail.com</p>
+            </div>
+          </div>
+
+          <div class="info-item" data-aos="fade-up" data-aos-delay="600">
+            <h3>Comunícate con nosotros ahora</h3>
+                <a href="https://wa.me/51923504595?text=Hola,%20me%20gustaría%20obtener%20información%20sobre%20EduRank" 
+                class="whatsapp-link"
+                target="_blank" 
+                rel="noopener noreferrer">
+              <i class="bi bi-whatsapp" style="font-size: 24px;"></i>
+              Chatear por WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-8">
+          <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+            <div class="row gy-4">
+              <div class="col-md-6">
+                <input type="text" name="name" class="form-control" placeholder="Tu Nombre" required>
+              </div>
+              <div class="col-md-6">
+                <input type="email" class="form-control" name="email" placeholder="Tu Email" required>
+              </div>
+              <div class="col-md-12">
+                <input type="text" class="form-control" name="subject" placeholder="Asunto" required>
+              </div>
+              <div class="col-md-12">
+                <textarea class="form-control" name="message" rows="6" placeholder="Mensaje" required></textarea>
+              </div>
+              <div class="col-md-12 text-center">
+                <div class="loading">Cargando</div>
+                <div class="error-message"></div>
+                <div class="sent-message">¡Tu mensaje ha sido enviado. Gracias!</div>
+                <button type="submit">Enviar Mensaje</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+
+{% block extra_head %}
+  <style>
+    .whatsapp-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 15px;
+      background-color: #25D366;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+      margin-top: 20px;
+      font-weight: 500;
+      font-size: 15px;
+    }
+    .whatsapp-link:hover {
+      background-color: #128C7E;
+      color: white;
+    }
+    .whatsapp-link img {
+      max-width: 24px;
+      height: 24px;
+      display: block;
+    }
+  </style>
+{% endblock %}

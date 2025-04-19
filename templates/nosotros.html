@@ -1,0 +1,47 @@
+{% extends 'maestra.html' %}
+
+{% block content %}
+<!-- Page Title -->
+<div class="page-title" data-aos="fade">
+  <div class="heading">
+    <div class="container">
+      <div class="row d-flex justify-content-center text-center">
+        <div class="col-lg-8">
+          <h1>Sobre Nosotros</h1>
+          <p class="mb-0">Somos un equipo comprometido con tu éxito académico. Nuestra misión es ayudarte a alcanzar tu meta de ingresar a la universidad de tus sueños.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <nav class="breadcrumbs">
+    <div class="container">
+      <ol>
+        <li><span>Inicio</span></li>
+        <li class="current">Sobre Nosotros</li>
+      </ol>
+    </div>
+  </nav>
+</div>
+
+<!-- About Us Section -->
+<section id="about-us" class="section about-us">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-up" data-aos-delay="100">
+        <img src="{{ url_for('static', filename='img/about-2.jpg') }}" class="img-fluid" alt="">
+      </div>
+      <div class="col-lg-6 order-2 order-lg-1 content" data-aos="fade-up" data-aos-delay="200">
+        <h3>Tu éxito es nuestra prioridad</h3>
+        <p class="fst-italic">
+          En EduRank nos especializamos en prepararte para alcanzar tus metas universitarias con métodos probados y efectivos.
+        </p>
+        <ul>
+          <li><i class="bi bi-check-circle"></i> <span>Exámenes reales explicados paso a paso en video</span></li>
+          <li><i class="bi bi-check-circle"></i> <span>Retroalimentación inmediata y seguimiento personalizado</span></li>
+          <li><i class="bi bi-check-circle"></i> <span>Sistema de ranking entre usuarios para motivar tu progreso</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

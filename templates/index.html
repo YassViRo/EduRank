@@ -1,0 +1,179 @@
+{% extends "maestra.html" %}
+
+{% block title %}Inicio - EduRank{% endblock %}
+
+{% block content %}
+  <!-- Hero Section -->
+  <section id="hero" class="hero section dark-background">
+    <img src="{{ url_for('static', filename='img/preparate_hoy.jpg') }}" alt="" data-aos="fade-in">
+    <div class="container">
+      <h2 data-aos="fade-up" data-aos-delay="100">Prepárate hoy,<br>Ingresa mañana</h2>
+      <p data-aos="fade-up" data-aos-delay="200">La plataforma líder en preparación para exámenes de admisión universitaria</p>
+      <div class="d-flex mt-4" data-aos="fade-up" data-aos-delay="300">
+        <a href="{{ url_for('login') }}" class="btn-get-started">Comienza tu preparación</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about section">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-6 order-1 order-lg-2" data-aos="fade-up" data-aos-delay="100">
+          <img src="{{ url_for('static', filename='img/exito_academico.png') }}" class="img-fluid" alt="">
+        </div>
+        <div class="col-lg-6 order-2 order-lg-1 content" data-aos="fade-up" data-aos-delay="200">
+          <h3>Tu éxito académico es nuestra prioridad</h3>
+          <p class="fst-italic">
+            Nos especializamos en prepararte para alcanzar tus metas universitarias con métodos probados y efectivos.
+          </p>
+          <ul>
+            <li><i class="bi bi-check-circle"></i> Exámenes reales explicados paso a paso en video.</li>
+            <li><i class="bi bi-check-circle"></i> Retroalimentación inmediata y seguimiento personalizado.</li>
+            <li><i class="bi bi-check-circle"></i> Sistema de ranking entre usuarios para motivar tu progreso y medir tu avance.</li>
+          </ul>
+          <a href="{{ url_for('nosotros') }}" class="read-more"><span>Conoce más</span><i class="bi bi-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Counts Section -->
+  <section id="counts" class="section counts light-background">
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="row gy-4 justify-content-center">
+        <div class="col-lg-4 col-md-6">
+          <div class="stats-item text-center w-100 h-100">
+            <span data-purecounter-start="0" data-purecounter-end="1232" data-purecounter-duration="1" class="purecounter"></span>
+            <p>Estudiantes</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="stats-item text-center w-100 h-100">
+            <span data-purecounter-start="0" data-purecounter-end="64" data-purecounter-duration="1" class="purecounter"></span>
+            <p>Exámenes</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="stats-item text-center w-100 h-100">
+            <span data-purecounter-start="0" data-purecounter-end="42" data-purecounter-duration="1" class="purecounter"></span>
+            <p>Simulacros</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Us Section -->
+  <section id="why-us" class="section why-us">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+          <div class="why-box">
+            <h3>¿Por qué elegir EduRank?</h3>
+            <p>Somos la única plataforma que combina exámenes reales, explicaciones en video y un sistema de ranking competitivo para maximizar tus posibilidades de ingreso a la universidad.</p>
+            <div class="text-center">
+              <a href="{{ url_for('nosotros') }}" class="more-btn"><span>Conoce más</span> <i class="bi bi-chevron-right"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-8 d-flex align-items-stretch">
+          <div class="row gy-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="col-xl-4">
+              <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                <i class="bi bi-clipboard-data"></i>
+                <h4>Exámenes Reales</h4>
+                <p>Practica con exámenes de admisión anteriores, explicados paso a paso</p>
+              </div>
+            </div>
+            <div class="col-xl-4">
+              <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                <i class="bi bi-gem"></i>
+                <h4>Videos Explicativos</h4>
+                <p>Aprende con videos detallados que explican cada pregunta del examen</p>
+              </div>
+            </div>
+            <div class="col-xl-4">
+              <div class="icon-box d-flex flex-column justify-content-center align-items-center">
+                <i class="bi bi-inboxes"></i>
+                <h4>Sistema de Ranking</h4>
+                <p>Compite con otros estudiantes y mide tu progreso en tiempo real</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="courses section">
+    <div class="container section-title" data-aos="fade-up">
+      <h2>Exámenes</h2>
+      <p>Exámenes más populares</p>
+    </div>
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100">
+          <div class="course-item">
+            <img src="{{ url_for('static', filename='img/UNMSM.jpg') }}" class="img-fluid" alt="...">
+            <div class="course-content">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="category">Medicina</p>
+                <p class="price">Gratis</p>
+              </div>
+              <h3><a href="{{ url_for('examen_detalle') }}">Examen de Admisión UNMSM</a></h3>
+              <p class="description">Prepárate para el examen de admisión de la Universidad Nacional Mayor de San Marcos con ejercicios resueltos y explicados.</p>
+              <div class="trainer d-flex justify-content-between align-items-center">
+                <div class="trainer-profile d-flex align-items-center"></div>
+                <div class="trainer-rank d-flex align-items-center">
+                  <i class="bi bi-person user-icon"></i>&nbsp;50
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-md-0" data-aos="zoom-in" data-aos-delay="200">
+          <div class="course-item">
+            <img src="{{ url_for('static', filename='img/uni.jpg') }}" class="img-fluid" alt="...">
+            <div class="course-content">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="category">Ingeniería</p>
+                <p class="price">Gratis</p>
+              </div>
+              <h3><a href="{{ url_for('examen_detalle') }}">Examen de Admisión UNI</a></h3>
+              <p class="description">Domina el examen de admisión de la Universidad Nacional de Ingeniería con nuestros recursos especializados.</p>
+              <div class="trainer d-flex justify-content-between align-items-center">
+                <div class="trainer-profile d-flex align-items-center"></div>
+                <div class="trainer-rank d-flex align-items-center">
+                  <i class="bi bi-person user-icon"></i>&nbsp;35
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6 d-flex align-items-stretch mt-4 mt-lg-0" data-aos="zoom-in" data-aos-delay="300">
+          <div class="course-item">
+            <img src="{{ url_for('static', filename='img/pucmm.jpg') }}" class="img-fluid" alt="...">
+            <div class="course-content">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <p class="category">Ciencias</p>
+                <p class="price">Gratis</p>
+              </div>
+              <h3><a href="{{ url_for('examen_detalle') }}">Examen de Admisión PUCMM</a></h3>
+              <p class="description">Examen PUCMM con preguntas tipo admisión, enfocadas en matemáticas, lectura y redacción. Ideal para prepararte con contenido realista y explicado.</p>
+              <div class="trainer d-flex justify-content-between align-items-center">
+                <div class="trainer-profile d-flex align-items-center"></div>
+                <div class="trainer-rank d-flex align-items-center">
+                  <i class="bi bi-person user-icon"></i>&nbsp;20
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
